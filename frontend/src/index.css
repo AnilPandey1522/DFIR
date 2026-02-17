@@ -1,0 +1,87 @@
+/* Global Reset and Colors */
+:root {
+  --bg-dark: #020617 !important;     /* Deeper Midnight Blue */
+  --bg-gradient: radial-gradient(circle at top right, #1e293b, #020617) !important;
+  --card-bg: #1e293b;                /* Slate Blue */
+  --card-hover: #334155;
+  --accent-blue: #38bdf8;            /* Cyber Sky Blue */
+  --accent-glow: rgba(56, 189, 248, 0.15);
+  --text-primary: #f8fafc;           /* Soft White */
+  --text-secondary: #94a3b8;         /* Slate Gray */
+  --border-color: #334155;
+  --success: #22c55e;
+  --danger: #ef4444;
+  --sidebar-width: 260px;
+}
+
+/* Base Body Styling */
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: var(--bg-gradient) fixed !important;
+  color: var(--text-primary);
+  font-family: 'Inter', -apple-system, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Professional Typography */
+h1, h2, h3 {
+  letter-spacing: -0.025em;
+  color: var(--text-primary);
+}
+
+/* Glassmorphism Card Effect */
+.forensic-card {
+  background: rgba(30, 41, 59, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.forensic-card:hover {
+  border-color: var(--accent-blue);
+  box-shadow: 0 0 20px var(--accent-glow);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-blue);
+}
+
+/* Button & Link Effects */
+button, a {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+/* Form Styling */
+input, select, textarea {
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input:focus, select:focus {
+  border-color: var(--accent-blue) !important;
+  box-shadow: 0 0 0 2px var(--accent-glow);
+}
